@@ -9,5 +9,7 @@
 | 5 | Timestamps stored as text | All | Converted to dates |
 | 6 | Column name typos | 3 columns | Renamed |
 | 7 | PatientId in scientific notation risk | All | Stored as text |
+| 8 | Records identical except AppointmentID | 1,199 (581 groups) | Flagged for review, see duplicate checks |
+| 9 | Same patient and day with conflicting No_show | 1,341 patient-days | Flagged for review |
 
 Principle followed: never silently delete records; flag, document and report.
