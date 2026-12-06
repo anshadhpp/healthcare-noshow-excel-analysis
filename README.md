@@ -78,4 +78,4 @@ Public "Medical Appointment No Shows" dataset (Brazil, Apr-Jun 2016). The raw CS
 - `excel/` workbook, `docs/` data dictionary, quality log and duplicate checks, `verification/` pandas script that re-checks the audit numbers
 
 ## Author
-**Anshad** | Aspiring Data Analyst | Doha, Qatar
+**Anshad** | Data Analyst | Doha, Qatar
