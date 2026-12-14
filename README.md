@@ -1,8 +1,8 @@
 # Healthcare Appointment No-Show Analysis (Advanced Excel)
 
-An end-to-end Excel analysis of **110,527 medical appointments** to understand why about **1 in 5 patients miss their appointment**. The project covers data cleaning, a data quality audit, KPI reporting and a dashboard, using the same workflow a health-centre data analyst follows for monthly and quarterly reporting.
+An end-to-end Excel analysis of **110,527 medical appointments** to understand why about **1 in 5 patients miss their appointment**. The project covers data cleaning, a data quality audit, KPI reporting and a dashboard, mirroring the data collection, quality-audit and reporting tasks of a health-centre data analyst.
 
-**Tools:** Microsoft Excel (Power Query, COUNTIFS/SUMIFS/AVERAGEIFS, IF/IFS, XLOOKUP, dynamic arrays, PivotTables, slicers, charts, conditional formatting, data validation)
+**Tools:** Microsoft Excel (COUNTIFS/SUMIFS/AVERAGEIFS, nested IF, PivotTables, slicers, charts, conditional formatting); Python (pandas) used only to independently verify the audit counts
 
 ---
 
@@ -45,12 +45,12 @@ Also found 3,539 records with age 0 (possible newborns or entry errors, needs th
 | Dashboard | KPI cards, 6 charts with an overall-average benchmark line, and formula-driven key insights |
 | Summary | No-show rate by gender, age group, weekday, wait band, condition and top 10 neighbourhoods |
 | DQ Audit | Formula-driven quality checks |
+| Pivot | PivotTable of no-show rate by age group with Gender and Neighbourhood slicers |
 | Duplicate Audit | Duplicate and demographic-consistency results with Excel reproduction steps |
 | Formula Lab | Formula reference used in the project |
 | Data | Cleaned data with helper columns: `WaitDays`, `AgeGroup`, `DQ_Flag`, `Weekday` |
 
 ## Screenshots
-<!-- Add your own screenshots to /images and update the paths -->
 ![Dashboard](images/dashboard.png)
 ![PivotTable](images/pivot.png)
 
@@ -61,7 +61,7 @@ Also found 3,539 records with age 0 (possible newborns or entry errors, needs th
 4. Added `WaitDays`, `AgeGroup`, `DQ_Flag`, `Weekday` helper columns.
 
 ## Data source
-Public "Medical Appointment No Shows" dataset (Brazil, Apr-Jun 2016). The raw CSV is not committed; see [`data/README.md`](data/README.md). The data is anonymised and used here for learning and portfolio purposes only.
+Public ["Medical Appointment No Shows" dataset on Kaggle](https://www.kaggle.com/datasets/joniarroba/noshowappointments) (public hospitals in Vitória, Brazil, Apr-Jun 2016). The raw CSV is not committed; see [`data/README.md`](data/README.md). The data is anonymised and used here for learning and portfolio purposes only.
 
 ## Limitations
 - No names, dates of birth or addresses, so true patient-matching (MPI) cannot be tested.
@@ -73,9 +73,10 @@ Public "Medical Appointment No Shows" dataset (Brazil, Apr-Jun 2016). The raw CS
 1. Download the workbook from `/excel`.
 2. Open the **Dashboard** sheet first.
 3. Click any cell in **Summary** or **DQ Audit** to see the formula behind it.
+4. Optional: to re-run the pandas verification, install Python with pandas, place the Kaggle CSV at `data/healthcare_noshows.csv`, and run `python verification/duplicate_and_consistency_checks.py`.
 
 ## Repo contents
 - `excel/` workbook, `docs/` data dictionary, quality log and duplicate checks, `verification/` pandas script that re-checks the audit numbers
 
 ## Author
-**Anshad** | Aspiring Data Analyst | Doha, Qatar
+**Anshad** | Aspiring Data Analyst | Doha, Qatar | [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
