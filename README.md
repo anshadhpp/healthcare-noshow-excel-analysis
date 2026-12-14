@@ -15,7 +15,7 @@ Missed appointments waste clinic capacity and delay care for other patients. Whi
 | Overall no-show rate is about **20.2%** | 22,319 of 110,527 appointments |
 | **Booking lead time is the strongest pattern** | Same-day appointments: 4.6% no-show. Booked 15+ days ahead: 32.7% |
 | Younger patients miss more | Ages 13-17: 26.6%. Ages 56+: 15.6% |
-| Patients who got an SMS missed *more* (27.6% vs 16.7%) | Likely because SMS reminders go mostly to long-wait bookings (confounding), so this is not proof that SMS causes no-shows |
+| Patients who got an SMS missed *more* overall (27.6% vs 16.7%), but this reverses once wait time is controlled | SMS patients wait 19 days on average vs 6 for others. Within each wait band they miss less (15-30 days: 29.8% vs 36.9%) |
 | Gender makes almost no difference | Female 20.3%, Male 20.0% |
 
 ## Recommendations
@@ -42,7 +42,7 @@ Also found 3,539 records with age 0 (possible newborns or entry errors, needs th
 | Sheet | Contents |
 |---|---|
 | Start Here | Method and legend |
-| Dashboard | KPI cards and 4 charts |
+| Dashboard | KPI cards, 6 charts with an overall-average benchmark line, and formula-driven key insights |
 | Summary | No-show rate by gender, age group, weekday, wait band, condition and top 10 neighbourhoods |
 | DQ Audit | Formula-driven quality checks |
 | Duplicate Audit | Duplicate and demographic-consistency results with Excel reproduction steps |
@@ -78,4 +78,4 @@ Public "Medical Appointment No Shows" dataset (Brazil, Apr-Jun 2016). The raw CS
 - `excel/` workbook, `docs/` data dictionary, quality log and duplicate checks, `verification/` pandas script that re-checks the audit numbers
 
 ## Author
-**Anshad** | Data Analyst | Doha, Qatar
+**Anshad** | Aspiring Data Analyst | Doha, Qatar
